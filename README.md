@@ -14,6 +14,7 @@ This project analyzes historical temperature data and develops forecasting model
 - **Records:** 462 monthly observations (2 columns: `month`, `mean_temp`)
 - **Time Period:** January 1982 – June 2020
 - **Data Quality:** No missing values or duplicate entries.
+- Dataset link :https://d3ilbtxij3aepc.cloudfront.net/projects/AI-Capstone-Projects/PRAICP-1003-AirTempTS.zip
 
 | Statistic | Mean Temp (°C) |
 | :--- | :---: |
